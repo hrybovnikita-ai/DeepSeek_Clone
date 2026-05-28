@@ -176,7 +176,9 @@ export default function SideBar({ userEmail, onLogout }) {
                 )
               );
             }
-          } catch {}
+          } catch {
+            console.log('Hello')
+          }
         }
       }
     } catch (error) {
